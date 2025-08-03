@@ -1,0 +1,15 @@
+﻿CREATE TABLE [dbo].[tUser]
+(
+	[UserId] INT NOT NULL PRIMARY KEY IDENTITY(1,1),
+	[UserTypeId] INT NULL,
+	[UserStatusId] INT NULL,
+	[BrancheId] INT NULL,
+	[UserName] NVARCHAR(50) NOT NULL,
+	[Password] NVARCHAR(50) NOT NULL,
+	[Email] NVARCHAR(100) NULL,
+	[CreatedDate] DATETIME NOT NULL DEFAULT GETDATE(),
+	[LastModifiedDate] DATETIME NOT NULL DEFAULT GETDATE(),
+	[CreatedBy] NVARCHAR(50) NOT NULL,
+	[LastModifiedBy] NVARCHAR(50) NOT NULL,
+	[IsDeleted] BIT NOT NULL DEFAULT 0,
+)
