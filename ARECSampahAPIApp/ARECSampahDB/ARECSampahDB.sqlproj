@@ -7,7 +7,7 @@
     <SchemaVersion>2.0</SchemaVersion>
     <ProjectVersion>4.1</ProjectVersion>
     <ProjectGuid>{e958c87a-7050-49ff-a393-cfcfb321cfaa}</ProjectGuid>
-    <DSP>Microsoft.Data.Tools.Schema.Sql.Sql160DatabaseSchemaProvider</DSP>
+    <DSP>Microsoft.Data.Tools.Schema.Sql.Sql150DatabaseSchemaProvider</DSP>
     <OutputType>Database</OutputType>
     <RootPath>
     </RootPath>
@@ -67,5 +67,12 @@
     <Build Include="dbo\StoredProcedures\prc_PCS_GetAllUsers.sql" />
     <Build Include="dbo\Tables\tBranche.sql" />
     <Build Include="dbo\StoredProcedures\prc_PCS_GetUserById.sql" />
+    <Build Include="dbo\StoredProcedures\prc_PCS_Update_Users.sql" />
+  </ItemGroup>
+  <ItemGroup>
+    <PostDeploy Include="Script.PostDeployment1.sql" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="ARECSampahDB.publish.xml" />
   </ItemGroup>
 </Project>

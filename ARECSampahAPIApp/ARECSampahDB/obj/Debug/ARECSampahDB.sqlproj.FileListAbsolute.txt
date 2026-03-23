@@ -1,0 +1,10 @@
+C:\Users\rusty\source\repos\ARECSampah\ARECSampahAPIApp\ARECSampahDB\bin\Debug\ARECSampahDB.dacpac
+C:\Users\rusty\source\repos\ARECSampah\ARECSampahAPIApp\ARECSampahDB\bin\Debug\ARECSampahDB.dll
+C:\Users\rusty\source\repos\ARECSampah\ARECSampahAPIApp\ARECSampahDB\bin\Debug\ARECSampahDB.pdb
+C:\Users\rusty\source\repos\ARECSampah\ARECSampahAPIApp\ARECSampahDB\obj\Debug\ARECSampahDB.sqlproj.AssemblyReference.cache
+C:\Users\rusty\source\repos\ARECSampah\ARECSampahAPIApp\ARECSampahDB\obj\Debug\ARECSampahDB.dll
+C:\Users\rusty\source\repos\ARECSampah\ARECSampahAPIApp\ARECSampahDB\obj\Debug\ARECSampahDB.pdb
+C:\Users\rusty\source\repos\ARECSampah\ARECSampahAPIApp\ARECSampahDB\obj\Debug\Model.xml
+C:\Users\rusty\source\repos\ARECSampah\ARECSampahAPIApp\ARECSampahDB\obj\Debug\refactor.xml
+C:\Users\rusty\source\repos\ARECSampah\ARECSampahAPIApp\ARECSampahDB\obj\Debug\postdeploy.sql
+C:\Users\rusty\source\repos\ARECSampah\ARECSampahAPIApp\ARECSampahDB\obj\Debug\predeploy.sql

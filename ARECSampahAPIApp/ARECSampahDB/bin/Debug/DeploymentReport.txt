@@ -1,0 +1,33 @@
+﻿** Highlights
+     Tables that will be recreated with data migrated
+       None
+     Clustered indexes that will be dropped
+       None
+     Clustered indexes that will be created
+       None
+     Possible data issues
+       None
+
+** User actions
+     Create
+       [dbo].[tBranche] (Table)
+       [dbo].[tUser] (Table)
+       [dbo].[tUserStatus] (Table)
+       [dbo].[tUserType] (Table)
+       Default Constraint: unnamed constraint on [dbo].[tBranche] (Default Constraint)
+       Default Constraint: unnamed constraint on [dbo].[tBranche] (Default Constraint)
+       Default Constraint: unnamed constraint on [dbo].[tBranche] (Default Constraint)
+       Default Constraint: unnamed constraint on [dbo].[tUser] (Default Constraint)
+       Default Constraint: unnamed constraint on [dbo].[tUser] (Default Constraint)
+       Default Constraint: unnamed constraint on [dbo].[tUser] (Default Constraint)
+       Default Constraint: unnamed constraint on [dbo].[tUserStatus] (Default Constraint)
+       Default Constraint: unnamed constraint on [dbo].[tUserStatus] (Default Constraint)
+       Default Constraint: unnamed constraint on [dbo].[tUserStatus] (Default Constraint)
+       Default Constraint: unnamed constraint on [dbo].[tUserType] (Default Constraint)
+       Default Constraint: unnamed constraint on [dbo].[tUserType] (Default Constraint)
+       Default Constraint: unnamed constraint on [dbo].[tUserType] (Default Constraint)
+       [dbo].[prc_PCS_GetAllUsers] (Procedure)
+       [dbo].[prc_PCS_GetUserById] (Procedure)
+       [dbo].[prc_PCS_Update_User] (Procedure)
+
+** Supporting actions
