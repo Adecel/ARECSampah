@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ARECSampahAPI")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ba986ed4f1c59ca05f9cbdb8d8e60cda87dd7f4d")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+3362237b4f073e6f59a61d0aacc958616ea6385a")]
 [assembly: System.Reflection.AssemblyProductAttribute("ARECSampahAPI")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ARECSampahAPI")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
